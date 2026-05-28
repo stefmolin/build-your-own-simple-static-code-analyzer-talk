@@ -14,7 +14,7 @@ def _extract_positional_args(
             'default': (
                 default.value
                 if default is not NO_DEFAULT
-                else default
+                else NO_DEFAULT
             ),
         }
         for arg, default in zip_longest(
