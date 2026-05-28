@@ -700,7 +700,7 @@ greet.Greeter.greet is missing a docstring
   <li class="fragment"><code>body</code>: AST of the function body, which can be used to infer return types, as well as whether the function raises any exceptions (out of scope)</li>
 </ul>
 
-<p class="fragment">For this keynote, we will focus on fully-typed code.</p>
+<p class="fragment">Here, we will focus on fully-typed code.</p>
 
 ---
 
